@@ -1,1 +1,2 @@
-MASTER: config changed differenctly
+MASTER: config changed differently
+FEATURE: config updated
